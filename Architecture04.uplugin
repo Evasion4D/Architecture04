@@ -1,7 +1,7 @@
 {
 	"FileVersion": 3,
 	"Version": 2,
-	"VersionName": "2.0.2",
+	"VersionName": "2.0.3",
 	"FriendlyName": "Architecture04",
 	"Description": "",
 	"Category": "Modding",
@@ -24,9 +24,9 @@
 		{
 			"Name": "JeanMichelCommonlib",
 			"Enabled": true,
-			"SemVersion": "3.0.1"
+			"SemVersion": "3.0.2"
 		}
 	],
-	"SemVersion": "2.0.2",
-	"GameVersion": ">=502094"
+	"SemVersion": "2.0.3",
+	"GameVersion": ">=517554"
 }
